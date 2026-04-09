@@ -1,0 +1,1 @@
+{"id":"/assets/index-c2tt9d_n.js","path":"/assets/index-c2tt9d_n.js","sha":"da7ccd935d56767954dd8f9f8a8b6b3b8617492c","mime_type":"application/javascript","size":188314,"site_id":"f9b8beec-f896-4048-967d-f3f6fac949bf","deploy_id":"685d0fbf96b88dc6f3fc0862"}
